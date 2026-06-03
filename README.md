@@ -1,6 +1,6 @@
-# Go Microservices Boilerplate
+# Go Microservices Inventory Management System Boilerplate
 
-A production-ready Go microservices boilerplate using gRPC for inter-service communication, Gin for the HTTP API gateway, PostgreSQL with GORM, and Redis for caching.
+A production-ready Go microservices Inventory Management System boilerplate using gRPC for inter-service communication, Gin for the HTTP API gateway, PostgreSQL with GORM, and Redis for caching.
 
 ## Architecture
 
@@ -24,9 +24,6 @@ A production-ready Go microservices boilerplate using gRPC for inter-service com
 ├── proto/                # Protocol Buffer definitions
 │   ├── user/
 │   ├── inventory/
-│   ├── pos/
-│   ├── commissions/
-│   ├── analytics/
 │   └── protogen/         # Generated Go code from protos
 ├── makefile
 ├── go.mod
@@ -40,8 +37,6 @@ A production-ready Go microservices boilerplate using gRPC for inter-service com
 | Gateway     | 8080  | HTTP API Gateway                     |
 | User        | 50051 | Auth, users, employees, roles        |
 | Inventory   | 50052 | Products, stock, warehouses, suppliers |
-| POS         | 50053 | Point of sale (proto defined)        |
-| Commissions | 50054 | Commission calculations (proto defined) |
 
 ## Prerequisites
 
